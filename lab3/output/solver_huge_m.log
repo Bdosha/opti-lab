@@ -1,0 +1,27 @@
+LP has 66 rows; 36 cols; 156 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+06]
+  Cost    [1e+00, 4e+05]
+  Bound   [1e+00, 1e+00]
+  RHS     [2e+00, 1e+06]
+WARNING: Problem has some excessively large bounds on constraints
+WARNING:    Consider scaling the    bounds by 1e-1, or setting the user_bound_scale option to -1
+WARNING: Problem is badly scaled, which may compromise the speed, accuracy and reliability of solvers in HiGHS
+Presolving model
+66 rows, 36 cols, 156 nonzeros 0s
+54 rows, 36 cols, 132 nonzeros 0s
+Presolve reductions: rows 54(-12); columns 36(-0); nonzeros 132(-24) 
+Presolve reductions: rows 54(-12); columns 36(-0); nonzeros 132(-24) 
+Solving the presolved LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0    -5.4397974637e+02 Ph1: 48(74); Du: 24(543.98) 0.0s
+         33    -6.0317947449e+04 Pr: 0(0) 0.0s
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Model status        : Optimal
+Simplex   iterations: 33
+Objective value     : -6.0317947449e+04
+P-D objective error :  4.2219010479e-16
+HiGHS run time      :          0.00

@@ -1,0 +1,8 @@
+{
+  "N": 3,
+  "Q": 0,
+  "Y": 26,
+  "V": 18,
+  "seed": 10003,
+  "note": "Прибыль, спрос, нормы расхода и запасы получены из базовой таблицы умножением на множители uniform от numpy Generator(seed). База лежит в src/generate.py: BASE_PROFIT, BASE_DEMAND, BASE_USE, BASE_STOCK."
+}

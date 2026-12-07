@@ -1,0 +1,28 @@
+LP has 41 rows; 30 cols; 90 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [6e-01, 3e+00]
+  Bound   [0e+00, 0e+00]
+  RHS     [2e+00, 8e+00]
+Presolving model
+41 rows, 30 cols, 90 nonzeros 0s
+Initial sweep identifies 0 + 30 + 0 = 30 / 41 empty + singleton + redundant rows
+11 rows, 30 cols, 60 nonzeros 0s
+Considering dependency of 6 equations in 30 variables with 36 nonzeros
+Dependent equations search removed 0 equations and 0 nonzeros
+11 rows, 30 cols, 60 nonzeros 0s
+Presolve reductions: rows 11(-30); columns 30(-0); nonzeros 60(-30) 
+Presolve reductions: rows 11(-30); columns 30(-0); nonzeros 60(-30) 
+Solving the presolved LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(32.4) 0.0s
+         10     4.0722000000e+01 Pr: 0(0) 0.0s
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Model status        : Optimal
+Simplex   iterations: 10
+Objective value     :  4.0722000000e+01
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          0.00

@@ -1,0 +1,5 @@
+scenario,status,obj_hours,check_ok
+базовый,kOptimal,31.65,True
+отказ дуги,kOptimal,31.91,True
+спрос +20%,kOptimal,40.722,True
+жадный,feasible,32.9,True

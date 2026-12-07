@@ -1,0 +1,26 @@
+LP has 10 rows; 6 cols; 30 nonzeros
+Coefficient ranges:
+  Matrix  [1e-01, 5e+00]
+  Cost    [5e+02, 7e+03]
+  Bound   [0e+00, 0e+00]
+  RHS     [2e+01, 9e+01]
+Presolving model
+10 rows, 6 cols, 30 nonzeros 0s
+Initial sweep identifies 0 + 6 + 0 = 6 / 10 empty + singleton + redundant rows
+4 rows, 6 cols, 24 nonzeros 0s
+4 rows, 6 cols, 24 nonzeros 0s
+Presolve reductions: rows 4(-6); columns 6(-0); nonzeros 24(-6) 
+Presolve reductions: rows 4(-6); columns 6(-0); nonzeros 24(-6) 
+Solving the presolved LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 0.0s
+          6    -1.4785794146e+05 Pr: 0(0) 0.0s
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Model status        : Optimal
+Simplex   iterations: 6
+Objective value     :  1.4785794146e+05
+P-D objective error :  9.8417885952e-17
+HiGHS run time      :          0.00

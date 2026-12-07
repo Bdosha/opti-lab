@@ -1,0 +1,4 @@
+scenario,status,lost_revenue_rub,budget_rub,required_savings_rub,closed,check_ok
+базовый,kOptimal,366500.0,1105000.0,220000.0,"точка 1, точка 5, точка 9, точка 12",True
+дефицит,kOptimal,427900.0,884000.0,220000.0,"точка 1, точка 9, точка 11",True
+стресс,kOptimal,652900.0,884000.0,264000.0,"точка 1, точка 4, точка 9, точка 11",True
